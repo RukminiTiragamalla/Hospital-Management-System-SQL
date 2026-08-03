@@ -1,0 +1,3 @@
+SELECT *
+FROM patients
+LIMIT 10;

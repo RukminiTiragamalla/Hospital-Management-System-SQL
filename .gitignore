@@ -1,0 +1,37 @@
+# ==========================
+# Operating System Files
+# ==========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================
+# MySQL Workbench Backup Files
+# ==========================
+*.bak
+*.backup
+*.autosave
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.temp
+*.log
+
+# ==========================
+# IDE Files
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# Python Cache (if used later)
+# ==========================
+__pycache__/
+*.pyc
+
+# ==========================
+# Environment Files
+# ==========================
+.env

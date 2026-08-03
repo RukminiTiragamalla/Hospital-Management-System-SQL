@@ -1,0 +1,5 @@
+SELECT *
+FROM patients
+WHERE date_of_birth
+BETWEEN '1980-01-01'
+AND '2000-12-31';
